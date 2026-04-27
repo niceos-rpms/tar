@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "tar-1.35.tar.xz",
+      "gost12": "28c6f7106e221ac2de7cc5d8668f91aaf8be7e08d363365592e94f51aa47e005",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "tar-1.35.tar.xz",
+      "remote_url": "https://ftp.gnu.org/gnu/tar/tar-1.35.tar.xz",
+      "sha256": "4d62ff37342ec7aed748535323930c7cf94acf71c3591882b26a7ea50f3edc16",
+      "size": 2317208,
+      "token": "https://ftp.gnu.org/gnu/tar/tar-1.35.tar.xz",
+      "wanted": "tar-1.35.tar.xz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "tar",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "1.35-1",
+    "name": "tar",
+    "release": "1",
+    "version": "1.35"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "tar.spec",
+    "gost12": "1a0c1e1444d5825cf241f9630ebb3c235fd7d4e9ffb503fac9b14b2bff0cdc49",
+    "preprocessed_sha256": "84e45dce43abb9822c0380b8a3ef6967783df0ee46b49927ce5e9cbcd6f3ebce",
+    "sha256": "79575f0f35edf482bc5163f07d3e09dc55249bb374d7eca8f8332197c870c463"
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:tar:tar:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "libacl-devel"
+    ],
+    "Provides": [
+      "bundled(gnulib)"
+    ],
+    "Requires": [
+      "libacl"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/tar@1.35-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "aa2ce78c624f8c117617a754c2a642b0b0fe358b92261c18386bc9865339d14e",
+  "metadata_format": 2,
+  "package_dir": "tar",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/tar.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "tar-1.35.tar.xz",
+        "gost12": "28c6f7106e221ac2de7cc5d8668f91aaf8be7e08d363365592e94f51aa47e005",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "tar-1.35.tar.xz",
+        "remote_url": "https://ftp.gnu.org/gnu/tar/tar-1.35.tar.xz",
+        "sha256": "4d62ff37342ec7aed748535323930c7cf94acf71c3591882b26a7ea50f3edc16",
+        "size": 2317208,
+        "token": "https://ftp.gnu.org/gnu/tar/tar-1.35.tar.xz",
+        "wanted": "tar-1.35.tar.xz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "1.35-1",
+    "gost12": "1a0c1e1444d5825cf241f9630ebb3c235fd7d4e9ffb503fac9b14b2bff0cdc49",
+    "license": "GPL-3.0-or-later",
+    "name_tag": "tar",
+    "preprocessed_sha256": "84e45dce43abb9822c0380b8a3ef6967783df0ee46b49927ce5e9cbcd6f3ebce",
+    "release": "1",
+    "sha256": "79575f0f35edf482bc5163f07d3e09dc55249bb374d7eca8f8332197c870c463",
+    "summary": "Create, modify, and extract archives in tar format",
+    "url": "https://www.gnu.org/software/tar",
+    "version": "1.35"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "ftp.gnu.org",
+      "www.gnu.org"
+    ]
+  }
+}

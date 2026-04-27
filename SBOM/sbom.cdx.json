@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.gnu.org/software/tar"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-3.0-or-later"
+          }
+        }
+      ],
+      "name": "tar",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "tar"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.35-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "79575f0f35edf482bc5163f07d3e09dc55249bb374d7eca8f8332197c870c463"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "aa2ce78c624f8c117617a754c2a642b0b0fe358b92261c18386bc9865339d14e"
+        }
+      ],
+      "purl": "pkg:rpm/tar@1.35-1",
+      "type": "library",
+      "version": "1.35-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "4d62ff37342ec7aed748535323930c7cf94acf71c3591882b26a7ea50f3edc16"
+        }
+      ],
+      "name": "tar-1.35.tar.xz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://ftp.gnu.org/gnu/tar/tar-1.35.tar.xz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "tar-1.35.tar.xz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.gnu.org/software/tar"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-3.0-or-later"
+          }
+        }
+      ],
+      "name": "tar",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "tar"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.35-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "79575f0f35edf482bc5163f07d3e09dc55249bb374d7eca8f8332197c870c463"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "aa2ce78c624f8c117617a754c2a642b0b0fe358b92261c18386bc9865339d14e"
+        }
+      ],
+      "purl": "pkg:rpm/tar@1.35-1",
+      "type": "library",
+      "version": "1.35-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
