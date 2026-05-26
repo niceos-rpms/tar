@@ -27,11 +27,11 @@
         },
         {
           "name": "niceos:spec_sha256",
-          "value": "79575f0f35edf482bc5163f07d3e09dc55249bb374d7eca8f8332197c870c463"
+          "value": "7c3d4715454b1edaa0e6ad10408ce43ca4a64d28312a38b58fc24775d377f677"
         },
         {
           "name": "niceos:lock_sha256",
-          "value": "aa2ce78c624f8c117617a754c2a642b0b0fe358b92261c18386bc9865339d14e"
+          "value": "02411003f2ac3bb14f0ff6b50d2c3b80b31373c6a7bc25525e97b35f716adf96"
         }
       ],
       "purl": "pkg:rpm/tar@1.35-1",
@@ -94,11 +94,11 @@
         },
         {
           "name": "niceos:spec_sha256",
-          "value": "79575f0f35edf482bc5163f07d3e09dc55249bb374d7eca8f8332197c870c463"
+          "value": "7c3d4715454b1edaa0e6ad10408ce43ca4a64d28312a38b58fc24775d377f677"
         },
         {
           "name": "niceos:lock_sha256",
-          "value": "aa2ce78c624f8c117617a754c2a642b0b0fe358b92261c18386bc9865339d14e"
+          "value": "02411003f2ac3bb14f0ff6b50d2c3b80b31373c6a7bc25525e97b35f716adf96"
         }
       ],
       "purl": "pkg:rpm/tar@1.35-1",

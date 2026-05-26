@@ -35,8 +35,8 @@
   },
   "spec": {
     "file": "tar.spec",
-    "gost12": "1a0c1e1444d5825cf241f9630ebb3c235fd7d4e9ffb503fac9b14b2bff0cdc49",
-    "preprocessed_sha256": "84e45dce43abb9822c0380b8a3ef6967783df0ee46b49927ce5e9cbcd6f3ebce",
-    "sha256": "79575f0f35edf482bc5163f07d3e09dc55249bb374d7eca8f8332197c870c463"
+    "gost12": "4d6128cfa109c0481d2f316fefdc3f527512169380b321bc79e6f7bfca65155a",
+    "preprocessed_sha256": "b59f48413296178604c34957fa5d37ad2b1f0d6775e46cba422ddd1927b9b464",
+    "sha256": "7c3d4715454b1edaa0e6ad10408ce43ca4a64d28312a38b58fc24775d377f677"
   }
 }

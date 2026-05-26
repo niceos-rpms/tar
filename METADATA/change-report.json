@@ -1,5 +1,9 @@
 {
-  "actions": [],
+  "actions": [
+    "source_added:tar-1.35.tar.xz",
+    "lock_written",
+    "metadata_written"
+  ],
   "diff": {
     "package": "tar",
     "package_fields": {
@@ -42,10 +46,10 @@
     },
     "spec": {
       "changed_vs_dst": false,
-      "changed_vs_lock": false,
-      "dst_sha256": "79575f0f35edf482bc5163f07d3e09dc55249bb374d7eca8f8332197c870c463",
+      "changed_vs_lock": true,
+      "dst_sha256": "7c3d4715454b1edaa0e6ad10408ce43ca4a64d28312a38b58fc24775d377f677",
       "exists_in_core": true,
-      "new_sha256": "79575f0f35edf482bc5163f07d3e09dc55249bb374d7eca8f8332197c870c463",
+      "new_sha256": "7c3d4715454b1edaa0e6ad10408ce43ca4a64d28312a38b58fc24775d377f677",
       "old_lock_sha256": "79575f0f35edf482bc5163f07d3e09dc55249bb374d7eca8f8332197c870c463"
     },
     "spec_file": "tar.spec",
@@ -59,5 +63,5 @@
   },
   "mode": "update",
   "package": "tar",
-  "run_id": "20260427T175349Z"
+  "run_id": "20260526T115222Z"
 }
